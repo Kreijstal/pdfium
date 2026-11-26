@@ -13,8 +13,8 @@
 #include "core/fxcrt/unowned_ptr.h"
 #include "core/fxcrt/widestring.h"
 #include "fxjs/gc/heap.h"
-#include "v8/include/cppgc/garbage-collected.h"
-#include "v8/include/cppgc/member.h"
+#include "cppgc/garbage-collected.h"
+#include "cppgc/member.h"
 #include "xfa/fgas/crt/locale_mgr_iface.h"
 #include "xfa/fxfa/parser/gced_locale_iface.h"
 

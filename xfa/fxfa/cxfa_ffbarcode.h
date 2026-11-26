@@ -8,8 +8,8 @@
 #define XFA_FXFA_CXFA_FFBARCODE_H_
 
 #include "fxbarcode/BC_Library.h"
-#include "v8/include/cppgc/member.h"
-#include "v8/include/cppgc/visitor.h"
+#include "cppgc/member.h"
+#include "cppgc/visitor.h"
 #include "xfa/fxfa/cxfa_ffpageview.h"
 #include "xfa/fxfa/cxfa_fftextedit.h"
 

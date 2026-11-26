@@ -12,9 +12,9 @@
 
 #include "core/fxcrt/bytestring.h"
 #include "core/fxcrt/unowned_ptr.h"
-#include "v8/include/cppgc/persistent.h"
-#include "v8/include/v8-forward.h"
-#include "v8/include/v8-persistent-handle.h"
+#include "cppgc/persistent.h"
+#include "v8-forward.h"
+#include "v8-persistent-handle.h"
 
 class CFXJSE_Class;
 class CFXJSE_HostObject;

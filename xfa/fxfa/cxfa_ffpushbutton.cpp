@@ -8,7 +8,7 @@
 
 #include "core/fxcrt/check.h"
 #include "core/fxcrt/mask.h"
-#include "v8/include/cppgc/visitor.h"
+#include "cppgc/visitor.h"
 #include "xfa/fgas/graphics/cfgas_gecolor.h"
 #include "xfa/fgas/graphics/cfgas_gepath.h"
 #include "xfa/fwl/cfwl_notedriver.h"

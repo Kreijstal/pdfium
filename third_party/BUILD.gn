@@ -363,7 +363,7 @@ config("system_zlib_config") {
 }
 
 group("zlib") {
-  if (use_system_zlib) {
+  if (pdfium_use_system_zlib) {
     public_configs = [ ":system_zlib_config" ]
   } else {
     public_deps = [ "//third_party/zlib" ]
@@ -485,8 +485,8 @@ source_set("fx_libopenjpeg") {
 
 if (!pdf_enable_rust_png) {
   assert(
-      use_system_libpng || checkout_libpng,
-      "Cannot use bundled libpng without checkout_libpng. Enable pdf_enable_rust_png or use_system_libpng.")
+      pdfium_use_system_libpng || checkout_libpng,
+      "Cannot use bundled libpng without checkout_libpng. Enable pdf_enable_rust_png or pdfium_use_system_libpng.")
 
   config("system_libpng_config") {
     libs = [ "png" ]
@@ -494,7 +494,7 @@ if (!pdf_enable_rust_png) {
   }
 
   group("png") {
-    if (use_system_libpng) {
+    if (pdfium_use_system_libpng) {
       public_configs = [ ":system_libpng_config" ]
     } else {
       public_deps = [ "//third_party/libpng" ]
@@ -503,7 +503,7 @@ if (!pdf_enable_rust_png) {
 }
 
 if (pdf_enable_xfa) {
-  if (use_system_libtiff) {
+  if (pdfium_use_system_libtiff) {
     config("system_tiff_config") {
       libs = [ "tiff" ]
       defines = [ "USE_SYSTEM_LIBTIFF" ]
@@ -524,6 +524,13 @@ if (pdf_enable_xfa) {
       if (is_win) {
         # Need to undefine the macro since it is redefined in tif_jpeg.c.
         configs -= [ "//build/config/win:lean_and_mean" ]
+        if (is_mingw) {
+          cflags = [
+            "-Wno-integer-overflow",
+            "-Wno-overflow",
+            "-Wno-shift-count-overflow"
+          ]
+        }
       }
       public_configs = [ ":fx_tiff_config" ]
       deps = [
@@ -582,7 +589,7 @@ if (pdf_enable_xfa) {
   }
 
   group("tiff") {
-    if (use_system_libtiff) {
+    if (pdfium_use_system_libtiff) {
       public_configs = [ ":system_tiff_config" ]
     } else {
       public_deps = [ ":fx_tiff" ]

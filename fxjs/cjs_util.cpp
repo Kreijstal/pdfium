@@ -26,7 +26,7 @@
 #include "fxjs/fxv8.h"
 #include "fxjs/js_define.h"
 #include "fxjs/js_resources.h"
-#include "v8/include/v8-date.h"
+#include "v8-date.h"
 
 #if BUILDFLAG(IS_ANDROID)
 #include <ctype.h>

@@ -9,9 +9,9 @@
 
 #include "core/fxcrt/cfx_timer.h"
 #include "fxjs/gc/heap.h"
-#include "v8/include/cppgc/garbage-collected.h"
-#include "v8/include/cppgc/member.h"
-#include "v8/include/cppgc/visitor.h"
+#include "cppgc/garbage-collected.h"
+#include "cppgc/member.h"
+#include "cppgc/visitor.h"
 #include "xfa/fwl/cfwl_widgetmgr.h"
 
 namespace pdfium {

@@ -10,7 +10,7 @@
 #include <vector>
 
 #include "core/fxcrt/check.h"
-#include "v8/include/cppgc/visitor.h"
+#include "cppgc/visitor.h"
 #include "xfa/fwl/cfwl_combobox.h"
 #include "xfa/fwl/cfwl_eventselectchanged.h"
 #include "xfa/fwl/cfwl_notedriver.h"

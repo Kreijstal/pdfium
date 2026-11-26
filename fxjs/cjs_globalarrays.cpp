@@ -9,8 +9,8 @@
 #include <iterator>
 
 #include "core/fxcrt/numerics/safe_conversions.h"
-#include "v8/include/v8-container.h"
-#include "v8/include/v8-isolate.h"
+#include "v8-container.h"
+#include "v8-isolate.h"
 
 #define GLOBAL_ARRAY(rt, name, ...)                                       \
   {                                                                       \

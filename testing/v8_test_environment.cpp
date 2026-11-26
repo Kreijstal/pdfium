@@ -10,10 +10,10 @@
 #include "core/fxcrt/check.h"
 #include "core/fxcrt/fx_system.h"
 #include "testing/v8_initializer.h"
-#include "v8/include/libplatform/libplatform.h"
-#include "v8/include/v8-isolate.h"
-#include "v8/include/v8-platform.h"
-#include "v8/include/v8-snapshot.h"
+#include "libplatform/libplatform.h"
+#include "v8-isolate.h"
+#include "v8-platform.h"
+#include "v8-snapshot.h"
 
 #ifdef V8_USE_EXTERNAL_STARTUP_DATA
 #include <stdlib.h>

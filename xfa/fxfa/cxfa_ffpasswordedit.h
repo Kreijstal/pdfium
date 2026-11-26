@@ -8,8 +8,8 @@
 #define XFA_FXFA_CXFA_FFPASSWORDEDIT_H_
 
 #include "fxjs/gc/heap.h"
-#include "v8/include/cppgc/member.h"
-#include "v8/include/cppgc/visitor.h"
+#include "cppgc/member.h"
+#include "cppgc/visitor.h"
 #include "xfa/fxfa/cxfa_fftextedit.h"
 
 class CXFA_PasswordEdit;

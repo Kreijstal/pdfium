@@ -279,11 +279,13 @@ config("skia_library_config") {
       # starts up, depending on the actual device memory).
       "SK_DEFAULT_FONT_CACHE_LIMIT=1048576",  # 1024 * 1024
     ]
+  } else if (is_mingw) {
+    defines += [ "SK_DEFAULT_FONT_CACHE_COUNT_LIMIT=256" ]
   } else {
     defines += [ "SK_DEFAULT_FONT_CACHE_LIMIT=20971520" ]  # 20 * 1024 * 1024
   }
 
-  if (is_win) {
+  if (is_msvc) {
     defines += [
       # On windows, GDI handles are a scarse system-wide resource so we have to
       # keep the glyph cache, which holds up to 4 GDI handles per entry, to a
@@ -355,7 +357,11 @@ component("skia") {
   ]
 
   if (is_win) {
-    libs = [ "fontsub.lib" ]
+    if (is_mingw) {
+      libs = [ "fontsub" ]
+    } else {
+      libs = [ "fontsub.lib" ]
+    }
   }
 
   # Select Skia ports.
@@ -554,7 +560,7 @@ skia_source_set("skia_core_and_effects") {
 if (current_cpu == "x86" || current_cpu == "x64") {
   skia_source_set("skia_opts_hsw") {
     sources = skia_opts.hsw_sources
-    if (!is_win) {
+    if (!is_msvc) {
       cflags = [
         "-mavx2",
         "-mbmi",
@@ -563,7 +569,7 @@ if (current_cpu == "x86" || current_cpu == "x64") {
         "-mfma",
       ]
     }
-    if (is_win) {
+    if (is_msvc) {
       cflags = [ "/arch:AVX2" ]
     }
     visibility = [ ":skia_opts" ]
@@ -601,7 +607,7 @@ skia_source_set("skia_opts") {
 if (current_cpu == "x64") {
   skia_source_set("skcms_TransformHsw") {
     sources = skcms_TransformHsw
-    if (!is_win) {
+    if (!is_msvc) {
       cflags = [
         "-w",
         "-march=haswell",
@@ -615,7 +621,7 @@ if (current_cpu == "x64") {
 
   skia_source_set("skcms_TransformSkx") {
     sources = skcms_TransformSkx
-    if (!is_win) {
+    if (!is_msvc) {
       cflags = [
         "-w",
         "-march=skylake-avx512",
@@ -639,7 +645,7 @@ if (current_cpu == "x64") {
 }
 
 source_set("skcms_TransformBaseline_and_public") {
-  if (!is_win || is_clang) {
+  if (!is_msvc || is_clang) {
     cflags = [
       "-w",
       "-std=c11",

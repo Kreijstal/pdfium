@@ -11,7 +11,7 @@
 #include <vector>
 
 #include "core/fxcrt/check.h"
-#include "v8/include/cppgc/visitor.h"
+#include "cppgc/visitor.h"
 #include "xfa/fde/cfde_textout.h"
 #include "xfa/fwl/cfwl_app.h"
 #include "xfa/fwl/cfwl_combobox.h"

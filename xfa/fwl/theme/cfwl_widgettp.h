@@ -14,7 +14,7 @@
 #include "core/fxcrt/fx_system.h"
 #include "core/fxcrt/retain_ptr.h"
 #include "core/fxge/dib/fx_dib.h"
-#include "v8/include/cppgc/garbage-collected.h"
+#include "cppgc/garbage-collected.h"
 #include "xfa/fwl/theme/cfwl_utils.h"
 
 class CFGAS_GEGraphics;

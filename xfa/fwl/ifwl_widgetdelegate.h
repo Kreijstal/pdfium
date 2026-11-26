@@ -7,7 +7,7 @@
 #ifndef XFA_FWL_IFWL_WIDGETDELEGATE_H_
 #define XFA_FWL_IFWL_WIDGETDELEGATE_H_
 
-#include "v8/include/cppgc/garbage-collected.h"
+#include "cppgc/garbage-collected.h"
 
 class CFGAS_GEGraphics;
 class CFX_Matrix;

@@ -7,8 +7,8 @@
 #ifndef XFA_FXFA_CXFA_FFLISTBOX_H_
 #define XFA_FXFA_CXFA_FFLISTBOX_H_
 
-#include "v8/include/cppgc/member.h"
-#include "v8/include/cppgc/prefinalizer.h"
+#include "cppgc/member.h"
+#include "cppgc/prefinalizer.h"
 #include "xfa/fxfa/cxfa_ffdropdown.h"
 
 class CXFA_FFListBox final : public CXFA_FFDropDown {

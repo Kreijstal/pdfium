@@ -12,7 +12,7 @@
 #include <vector>
 
 #include "testing/gtest/include/gtest/gtest.h"
-#include "v8/include/cppgc/member.h"
+#include "cppgc/member.h"
 
 namespace {
 

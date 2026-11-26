@@ -6,9 +6,9 @@
 #define FXJS_GC_GCED_TREE_NODE_H_
 
 #include "core/fxcrt/tree_node.h"
-#include "v8/include/cppgc/garbage-collected.h"
-#include "v8/include/cppgc/member.h"
-#include "v8/include/cppgc/visitor.h"
+#include "cppgc/garbage-collected.h"
+#include "cppgc/member.h"
+#include "cppgc/visitor.h"
 
 namespace fxjs {
 

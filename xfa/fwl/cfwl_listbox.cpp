@@ -13,7 +13,7 @@
 #include "core/fxcrt/containers/unique_ptr_adapters.h"
 #include "core/fxcrt/numerics/safe_conversions.h"
 #include "core/fxcrt/stl_util.h"
-#include "v8/include/cppgc/visitor.h"
+#include "cppgc/visitor.h"
 #include "xfa/fde/cfde_textout.h"
 #include "xfa/fgas/graphics/cfgas_gegraphics.h"
 #include "xfa/fwl/cfwl_app.h"

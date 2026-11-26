@@ -7,8 +7,8 @@
 #ifndef XFA_FXFA_PARSER_CXFA_ATTACHNODELIST_H_
 #define XFA_FXFA_PARSER_CXFA_ATTACHNODELIST_H_
 
-#include "v8/include/cppgc/member.h"
-#include "v8/include/cppgc/visitor.h"
+#include "cppgc/member.h"
+#include "cppgc/visitor.h"
 #include "xfa/fxfa/parser/cxfa_treelist.h"
 
 class CXFA_Document;

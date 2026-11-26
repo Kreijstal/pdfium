@@ -8,7 +8,7 @@
 #define XFA_FXFA_CXFA_FWLADAPTERWIDGETMGR_H_
 
 #include "fxjs/gc/heap.h"
-#include "v8/include/cppgc/garbage-collected.h"
+#include "cppgc/garbage-collected.h"
 #include "xfa/fwl/cfwl_widgetmgr.h"
 
 class CFX_RectF;

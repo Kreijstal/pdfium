@@ -9,7 +9,7 @@
 #include "core/fxcrt/span.h"
 #include "fxjs/cfx_isolate_wrapper.h"
 #include "fxjs/js_resources.h"
-#include "v8/include/v8-primitive.h"
+#include "v8-primitive.h"
 #include "xfa/fxfa/parser/cxfa_desc.h"
 
 const CJX_MethodSpec CJX_Desc::MethodSpecs[] = {{"metadata", metadata_static}};

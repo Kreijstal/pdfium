@@ -8,8 +8,8 @@
 #define XFA_FXFA_PARSER_CXFA_NODELOCALE_H_
 
 #include "fxjs/gc/heap.h"
-#include "v8/include/cppgc/garbage-collected.h"
-#include "v8/include/cppgc/member.h"
+#include "cppgc/garbage-collected.h"
+#include "cppgc/member.h"
 #include "xfa/fxfa/fxfa_basic.h"
 #include "xfa/fxfa/parser/gced_locale_iface.h"
 

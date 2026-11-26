@@ -11,7 +11,7 @@
 
 #include "core/fxcrt/fx_string.h"
 #include "core/fxcrt/span.h"
-#include "v8/include/v8-forward.h"
+#include "v8-forward.h"
 
 namespace pdfium {
 namespace fxjse {

@@ -10,9 +10,9 @@
 #include <vector>
 
 #include "fxjs/gc/heap.h"
-#include "v8/include/cppgc/garbage-collected.h"
-#include "v8/include/cppgc/member.h"
-#include "v8/include/cppgc/visitor.h"
+#include "cppgc/garbage-collected.h"
+#include "cppgc/member.h"
+#include "cppgc/visitor.h"
 
 class CXFA_List;
 

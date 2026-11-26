@@ -55,7 +55,7 @@ declare_args() {
   # If enabled, coexists in build with FreeType library and the default font
   # library is selectable at runtime.
   # Note that Fontations requires Skia and Rust support.
-  pdf_enable_fontations = pdf_enable_fontations_override
+  pdf_enable_fontations = pdf_enable_fontations_override && enable_rust_cxx
 
   # Build PDFium with Rust-based BMP decoder. If enabled, it ensures that PDFium
   # doesn't depend on its native C++ BMP decoder. Note that
@@ -87,13 +87,13 @@ declare_args() {
   use_system_libopenjpeg2 = false
 
   # Don't build against bundled libpng.
-  use_system_libpng = false
+  pdfium_use_system_libpng = false
 
   # Don't build against bundled libtiff.
-  use_system_libtiff = false
+  pdfium_use_system_libtiff = false
 
   # Don't build against bundled zlib.
-  use_system_zlib = false
+  pdfium_use_system_zlib = false
 }
 
 assert(!pdf_is_complete_lib || !is_component_build,

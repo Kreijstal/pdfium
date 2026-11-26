@@ -11,7 +11,7 @@
 
 #include <memory>
 
-#include "v8/include/v8-array-buffer.h"
+#include "v8-array-buffer.h"
 
 class CFX_V8ArrayBufferAllocator final : public v8::ArrayBuffer::Allocator {
  public:

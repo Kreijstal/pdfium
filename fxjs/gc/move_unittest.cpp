@@ -7,8 +7,8 @@
 #include "fxjs/gc/heap.h"
 #include "testing/fxgc_unittest.h"
 #include "testing/gtest/include/gtest/gtest.h"
-#include "v8/include/cppgc/member.h"
-#include "v8/include/cppgc/persistent.h"
+#include "cppgc/member.h"
+#include "cppgc/persistent.h"
 
 namespace {
 

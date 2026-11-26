@@ -9,7 +9,7 @@
 
 #include "core/fxcrt/raw_span.h"
 #include "core/fxcrt/widestring.h"
-#include "v8/include/cppgc/macros.h"
+#include "cppgc/macros.h"
 
 enum XFA_FM_TOKEN {
   TOKand,

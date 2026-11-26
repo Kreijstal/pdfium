@@ -11,7 +11,7 @@
 
 #include "core/fxcrt/unowned_ptr.h"
 #include "core/fxcrt/widestring.h"
-#include "v8/include/cppgc/macros.h"
+#include "cppgc/macros.h"
 #include "xfa/fxfa/parser/cxfa_node.h"
 
 class CFX_DateTime;

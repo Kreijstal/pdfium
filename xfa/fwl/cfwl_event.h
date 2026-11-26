@@ -8,7 +8,7 @@
 #define XFA_FWL_CFWL_EVENT_H_
 
 #include "core/fxcrt/unowned_ptr.h"
-#include "v8/include/cppgc/macros.h"
+#include "cppgc/macros.h"
 
 namespace pdfium {
 

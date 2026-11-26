@@ -9,7 +9,7 @@
 
 #include "core/fxcrt/fx_coordinates.h"
 #include "fpdfsdk/cpdfsdk_annot.h"
-#include "v8/include/cppgc/persistent.h"
+#include "cppgc/persistent.h"
 #include "xfa/fxfa/cxfa_ffwidget.h"
 
 class CPDFSDK_PageView;

@@ -10,8 +10,8 @@
 #include "core/fxcrt/fx_string.h"
 #include "fxjs/gc/heap.h"
 #include "fxjs/xfa/fxjse.h"
-#include "v8/include/cppgc/garbage-collected.h"
-#include "v8/include/cppgc/member.h"
+#include "cppgc/garbage-collected.h"
+#include "cppgc/member.h"
 #include "xfa/fxfa/fxfa_basic.h"
 
 namespace cppgc {

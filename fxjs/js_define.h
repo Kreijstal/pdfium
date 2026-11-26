@@ -15,7 +15,7 @@
 #include "fxjs/cjs_result.h"
 #include "fxjs/cjs_runtime.h"
 #include "fxjs/js_resources.h"
-#include "v8/include/v8-local-handle.h"
+#include "v8-local-handle.h"
 
 class CJS_Object;
 

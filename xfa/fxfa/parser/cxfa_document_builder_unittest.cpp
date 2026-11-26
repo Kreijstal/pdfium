@@ -11,8 +11,8 @@
 #include "core/fxcrt/xml/cfx_xmlparser.h"
 #include "testing/fxgc_unittest.h"
 #include "testing/gtest/include/gtest/gtest.h"
-#include "v8/include/cppgc/allocation.h"
-#include "v8/include/cppgc/persistent.h"
+#include "cppgc/allocation.h"
+#include "cppgc/persistent.h"
 #include "xfa/fxfa/parser/cxfa_document.h"
 
 class CXFADocumentBuilderTest : public FXGCUnitTest {

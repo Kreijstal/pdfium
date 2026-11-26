@@ -10,7 +10,7 @@
 #include "core/fxcrt/widetext_buffer.h"
 #include "testing/fxgc_unittest.h"
 #include "testing/gtest/include/gtest/gtest.h"
-#include "v8/include/cppgc/heap.h"
+#include "cppgc/heap.h"
 #include "xfa/fxfa/formcalc/cxfa_fmlexer.h"
 #include "xfa/fxfa/formcalc/cxfa_fmtojavascriptdepth.h"
 

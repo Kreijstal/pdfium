@@ -10,8 +10,8 @@
 #include "core/fxcrt/unowned_ptr.h"
 #include "core/fxcrt/widestring.h"
 #include "fxjs/gc/heap.h"
-#include "v8/include/cppgc/garbage-collected.h"
-#include "v8/include/cppgc/member.h"
+#include "cppgc/garbage-collected.h"
+#include "cppgc/member.h"
 #include "xfa/fwl/cfwl_app.h"
 
 class CXFA_FFDoc;

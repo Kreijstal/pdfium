@@ -8,7 +8,7 @@
 
 #include "core/fxcrt/fx_string.h"
 #include "fxjs/fxv8.h"
-#include "v8/include/v8-primitive.h"
+#include "v8-primitive.h"
 #include "xfa/fxfa/parser/cxfa_boolean.h"
 
 CJX_Boolean::CJX_Boolean(CXFA_Boolean* node) : CJX_Object(node) {}

@@ -11,8 +11,8 @@
 #include "testing/fxgc_unittest.h"
 #include "testing/gtest/include/gtest/gtest.h"
 #include "testing/v8_test_environment.h"
-#include "v8/include/cppgc/allocation.h"
-#include "v8/include/cppgc/persistent.h"
+#include "cppgc/allocation.h"
+#include "cppgc/persistent.h"
 
 namespace {
 

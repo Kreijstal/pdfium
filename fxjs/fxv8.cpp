@@ -8,12 +8,12 @@
 
 #include "core/fxcrt/compiler_specific.h"
 #include "core/fxcrt/numerics/safe_conversions.h"
-#include "v8/include/v8-container.h"
-#include "v8/include/v8-date.h"
-#include "v8/include/v8-exception.h"
-#include "v8/include/v8-isolate.h"
-#include "v8/include/v8-primitive.h"
-#include "v8/include/v8-value.h"
+#include "v8-container.h"
+#include "v8-date.h"
+#include "v8-exception.h"
+#include "v8-isolate.h"
+#include "v8-primitive.h"
+#include "v8-value.h"
 
 namespace fxv8 {
 

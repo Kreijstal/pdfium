@@ -15,9 +15,9 @@
 #include "fxjs/xfa/cfxjse_engine.h"
 #include "fxjs/xfa/cfxjse_isolatetracker.h"
 #include "testing/gtest/include/gtest/gtest.h"
-#include "v8/include/v8-container.h"
-#include "v8/include/v8-local-handle.h"
-#include "v8/include/v8-value.h"
+#include "v8-container.h"
+#include "v8-local-handle.h"
+#include "v8-value.h"
 
 XFAJSEmbedderTest::XFAJSEmbedderTest() = default;
 

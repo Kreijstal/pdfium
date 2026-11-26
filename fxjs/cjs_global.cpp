@@ -21,8 +21,8 @@
 #include "fxjs/fxv8.h"
 #include "fxjs/js_define.h"
 #include "fxjs/js_resources.h"
-#include "v8/include/v8-container.h"
-#include "v8/include/v8-isolate.h"
+#include "v8-container.h"
+#include "v8-isolate.h"
 
 namespace {
 

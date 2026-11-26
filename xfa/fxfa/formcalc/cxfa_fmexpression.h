@@ -13,8 +13,8 @@
 #include "core/fxcrt/widestring.h"
 #include "core/fxcrt/widetext_buffer.h"
 #include "fxjs/gc/heap.h"
-#include "v8/include/cppgc/garbage-collected.h"
-#include "v8/include/cppgc/member.h"
+#include "cppgc/garbage-collected.h"
+#include "cppgc/member.h"
 #include "xfa/fxfa/formcalc/cxfa_fmlexer.h"
 
 class CXFA_FMExpression : public cppgc::GarbageCollected<CXFA_FMExpression> {

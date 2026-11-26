@@ -14,8 +14,8 @@
 #include "fxjs/cjs_runtime.h"
 #include "fxjs/js_define.h"
 #include "fxjs/js_resources.h"
-#include "v8/include/v8-context.h"
-#include "v8/include/v8-isolate.h"
+#include "v8-context.h"
+#include "v8-isolate.h"
 
 CJS_EventContext::CJS_EventContext(CJS_Runtime* pRuntime)
     : runtime_(pRuntime), form_fill_env_(pRuntime->GetFormFillEnv()) {}

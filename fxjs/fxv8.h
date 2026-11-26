@@ -13,8 +13,8 @@
 
 #include "core/fxcrt/fx_string.h"
 #include "core/fxcrt/span.h"
-#include "v8/include/v8-forward.h"
-#include "v8/include/v8-object.h"
+#include "v8-forward.h"
+#include "v8-object.h"
 
 // The fxv8 functions soften up the interface to the V8 API. In particular,
 // PDFium uses size_t for sizes and indices, but V8 mostly uses ints, so

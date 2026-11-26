@@ -16,7 +16,7 @@
 #include "testing/gmock/include/gmock/gmock.h"
 #include "testing/gtest/include/gtest/gtest.h"
 #include "testing/scoped_set_tz.h"
-#include "v8/include/cppgc/persistent.h"
+#include "cppgc/persistent.h"
 #include "xfa/fxfa/parser/cxfa_localemgr.h"
 
 using ::testing::ElementsAre;

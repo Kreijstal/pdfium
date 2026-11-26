@@ -8,7 +8,7 @@
 
 #include "fxjs/cfxjs_engine.h"
 #include "fxjs/fxv8.h"
-#include "v8/include/v8-isolate.h"
+#include "v8-isolate.h"
 
 CFX_IsolateWrapper::CFX_IsolateWrapper(v8::Isolate* isolate)
     : isolate_(isolate) {}

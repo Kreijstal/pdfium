@@ -9,7 +9,7 @@
 #include <variant>
 
 #include "core/fxcrt/unowned_ptr_exclusion.h"
-#include "v8/include/cppgc/allocation.h"
+#include "cppgc/allocation.h"
 
 namespace cppgc {
 class Heap;

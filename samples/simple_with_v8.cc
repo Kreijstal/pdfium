@@ -11,10 +11,10 @@
 #include "public/fpdf_edit.h"
 #include "public/fpdf_formfill.h"
 #include "public/fpdfview.h"
-#include "v8/include/libplatform/libplatform.h"
-#include "v8/include/v8-array-buffer.h"
-#include "v8/include/v8-initialization.h"
-#include "v8/include/v8-isolate.h"
+#include "libplatform/libplatform.h"
+#include "v8-array-buffer.h"
+#include "v8-initialization.h"
+#include "v8-isolate.h"
 
 int main(int argc, const char* argv[]) {
   // V8 must be initialized before the PDFium library if using V8.

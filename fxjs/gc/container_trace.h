@@ -10,8 +10,8 @@
 #include <set>
 #include <vector>
 
-#include "v8/include/cppgc/member.h"
-#include "v8/include/cppgc/visitor.h"
+#include "cppgc/member.h"
+#include "cppgc/visitor.h"
 
 namespace fxgc {
 

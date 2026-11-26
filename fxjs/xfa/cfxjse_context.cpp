@@ -18,10 +18,10 @@
 #include "fxjs/xfa/cfxjse_isolatetracker.h"
 #include "fxjs/xfa/cfxjse_runtimedata.h"
 #include "fxjs/xfa/cjx_object.h"
-#include "v8/include/v8-exception.h"
-#include "v8/include/v8-function.h"
-#include "v8/include/v8-message.h"
-#include "v8/include/v8-script.h"
+#include "v8-exception.h"
+#include "v8-function.h"
+#include "v8-message.h"
+#include "v8-script.h"
 #include "xfa/fxfa/parser/cxfa_thisproxy.h"
 
 namespace {

@@ -9,7 +9,7 @@
 
 #include "core/fxcrt/mask.h"
 #include "core/fxcrt/unowned_ptr.h"
-#include "v8/include/cppgc/macros.h"
+#include "cppgc/macros.h"
 
 namespace pdfium {
 

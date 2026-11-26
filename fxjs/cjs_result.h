@@ -10,7 +10,7 @@
 #include <optional>
 
 #include "fxjs/js_resources.h"
-#include "v8/include/v8-forward.h"
+#include "v8-forward.h"
 
 class CJS_Result {
  public:

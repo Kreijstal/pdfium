@@ -10,8 +10,8 @@
 #include <memory>
 
 #include "fxjs/cfxjs_engine.h"
-#include "v8/include/v8-forward.h"
-#include "v8/include/v8-persistent-handle.h"
+#include "v8-forward.h"
+#include "v8-persistent-handle.h"
 
 class CFXJSE_RuntimeData final : public CFXJS_PerIsolateData::ExtensionIface {
  public:

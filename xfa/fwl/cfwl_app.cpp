@@ -6,7 +6,7 @@
 
 #include "xfa/fwl/cfwl_app.h"
 
-#include "v8/include/cppgc/allocation.h"
+#include "cppgc/allocation.h"
 #include "xfa/fwl/cfwl_notedriver.h"
 #include "xfa/fwl/cfwl_widget.h"
 #include "xfa/fwl/cfwl_widgetmgr.h"

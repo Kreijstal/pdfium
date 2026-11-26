@@ -7,7 +7,7 @@
 #include "fxjs/xfa/cjx_occur.h"
 
 #include "fxjs/fxv8.h"
-#include "v8/include/v8-primitive.h"
+#include "v8-primitive.h"
 #include "xfa/fxfa/parser/cxfa_occur.h"
 
 CJX_Occur::CJX_Occur(CXFA_Occur* node) : CJX_Node(node) {}

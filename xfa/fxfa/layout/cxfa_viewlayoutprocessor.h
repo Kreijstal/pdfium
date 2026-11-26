@@ -16,10 +16,10 @@
 #include "core/fxcrt/unowned_ptr.h"
 #include "core/fxcrt/unowned_ptr_exclusion.h"
 #include "fxjs/gc/heap.h"
-#include "v8/include/cppgc/garbage-collected.h"
-#include "v8/include/cppgc/member.h"
-#include "v8/include/cppgc/prefinalizer.h"
-#include "v8/include/cppgc/visitor.h"
+#include "cppgc/garbage-collected.h"
+#include "cppgc/member.h"
+#include "cppgc/prefinalizer.h"
+#include "cppgc/visitor.h"
 #include "xfa/fxfa/layout/cxfa_contentlayoutprocessor.h"
 
 class CXFA_LayoutItem;

@@ -11,10 +11,10 @@
 #include "core/fxcrt/check.h"
 #include "core/fxcrt/check_op.h"
 #include "core/fxcrt/fx_system.h"
-#include "v8/include/cppgc/heap.h"
-#include "v8/include/v8-cppgc.h"
-#include "v8/include/v8-isolate.h"
-#include "v8/include/v8-platform.h"
+#include "cppgc/heap.h"
+#include "v8-cppgc.h"
+#include "v8-isolate.h"
+#include "v8-platform.h"
 
 namespace {
 

@@ -9,8 +9,8 @@
 
 #include <type_traits>
 #include "core/fxcrt/unowned_ptr.h"
-#include "v8/include/cppgc/macros.h"
-#include "v8/include/cppgc/type-traits.h"
+#include "cppgc/macros.h"
+#include "cppgc/type-traits.h"
 
 template <class NodeType,
           class TraverseStrategy,

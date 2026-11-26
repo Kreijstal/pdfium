@@ -9,7 +9,7 @@
 
 #include "core/fxcrt/widestring.h"
 #include "fxjs/xfa/cfxjse_engine.h"
-#include "v8/include/cppgc/persistent.h"
+#include "cppgc/persistent.h"
 #include "xfa/fxfa/fxfa_basic.h"
 
 class CXFA_Node;

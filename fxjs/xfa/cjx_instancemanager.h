@@ -9,7 +9,7 @@
 
 #include "fxjs/xfa/cjx_node.h"
 #include "fxjs/xfa/jse_define.h"
-#include "v8/include/v8-forward.h"
+#include "v8-forward.h"
 
 class CXFA_InstanceManager;
 

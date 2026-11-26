@@ -9,9 +9,9 @@
 
 #include "fxjs/gc/gced_tree_node.h"
 #include "fxjs/gc/heap.h"
-#include "v8/include/cppgc/member.h"
-#include "v8/include/cppgc/prefinalizer.h"
-#include "v8/include/cppgc/visitor.h"
+#include "cppgc/member.h"
+#include "cppgc/prefinalizer.h"
+#include "cppgc/visitor.h"
 
 class CXFA_ContentLayoutItem;
 class CXFA_Node;

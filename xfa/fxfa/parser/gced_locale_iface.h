@@ -7,7 +7,7 @@
 #ifndef XFA_FXFA_PARSER_GCED_LOCALE_IFACE_H_
 #define XFA_FXFA_PARSER_GCED_LOCALE_IFACE_H_
 
-#include "v8/include/cppgc/garbage-collected.h"
+#include "cppgc/garbage-collected.h"
 #include "xfa/fgas/crt/locale_iface.h"
 
 class GCedLocaleIface : public cppgc::GarbageCollected<GCedLocaleIface>,

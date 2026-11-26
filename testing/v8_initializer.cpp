@@ -15,12 +15,12 @@
 #include "public/fpdfview.h"
 #include "testing/utils/file_util.h"
 #include "testing/utils/path_service.h"
-#include "v8/include/libplatform/libplatform.h"
-#include "v8/include/v8-initialization.h"
-#include "v8/include/v8-snapshot.h"
+#include "libplatform/libplatform.h"
+#include "v8-initialization.h"
+#include "v8-snapshot.h"
 
 #ifdef PDF_ENABLE_XFA
-#include "v8/include/cppgc/platform.h"
+#include "cppgc/platform.h"
 #endif
 
 namespace {

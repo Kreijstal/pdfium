@@ -8,8 +8,8 @@
 #define XFA_FXFA_LAYOUT_CXFA_VIEWLAYOUTITEM_H_
 
 #include "core/fxcrt/fx_coordinates.h"
-#include "v8/include/cppgc/member.h"
-#include "v8/include/cppgc/visitor.h"
+#include "cppgc/member.h"
+#include "cppgc/visitor.h"
 #include "xfa/fxfa/layout/cxfa_layoutitem.h"
 
 class CXFA_FFPageView;

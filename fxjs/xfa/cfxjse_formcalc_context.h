@@ -16,9 +16,9 @@
 #include "core/fxcrt/unowned_ptr.h"
 #include "core/fxcrt/widetext_buffer.h"
 #include "fxjs/xfa/fxjse.h"
-#include "v8/include/cppgc/persistent.h"
-#include "v8/include/v8-forward.h"
-#include "v8/include/v8-persistent-handle.h"
+#include "cppgc/persistent.h"
+#include "v8-forward.h"
+#include "v8-persistent-handle.h"
 
 class CFXJSE_Context;
 class CXFA_Document;
